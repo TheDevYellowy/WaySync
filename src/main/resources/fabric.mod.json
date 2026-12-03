@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "waysync",
+  "version": "${version}",
+  "name": "WaySync",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/invsync/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "je.wayrith.invsync.Invsync"
+    ]
+  },
+  "mixins": [
+    "invsync.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": ">=1.20 <26.1"
+  }
+}
